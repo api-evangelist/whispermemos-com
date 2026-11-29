@@ -1,4 +1,4 @@
-# whispermemos-com
+# Whisper Memos
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-whispermemos-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://whispermemos.com/
+Whisper Memos is an AI-powered voice recorder app for iPhone and Apple Watch that captures audio memos, transcribes them, and delivers formatted email summaries. Users can record hands‑free via watch complications, lock‑screen widgets, or Siri shortcuts, customize AI summary prompts, and integrate results with tools like Notion, Trello, and Drafts. The service emphasizes privacy, storing data only as long as needed, and offers a private mode that auto‑deletes transcripts after delivery.
+
+**Areas:** Voice Recorder · Transcription · iOS App · Integration · Meeting Notes · Audio Journaling
+
+## Whisper Memos on APIs.io
+
+Everything profiled for Whisper Memos is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whispermemos-com/](https://apis.io/providers/whispermemos-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Whisper Memos API](https://apis.io/apis/whispermemos-com/whisper-memos-api/) — API for Whisper Memos providing voice memo recording, transcription, and email summary features.
+- [Whisper Memos API](https://apis.io/apis/whispermemos-com/whispermemos-com-api/) — Whisper Memos API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [PostZapierIntegrationsResponse](https://apis.io/schemas/whispermemos-com/whispermemos-com-post-zapier-integrations-response/)
+- [PostZapierListRequest](https://apis.io/schemas/whispermemos-com/whispermemos-com-post-zapier-list-request/)
+- [PostZapierListResponse](https://apis.io/schemas/whispermemos-com/whispermemos-com-post-zapier-list-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Whispermemos Com Context](https://apis.io/jsonld/whispermemos-com/whispermemos-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Whisper Memos API Rules](https://apis.io/rules/whispermemos-com/whispermemos-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Whisper Memos Authentication](https://apis.io/security/whispermemos-com/whispermemos-com-authentication/)
+- [Whisper Memos Domain Security](https://apis.io/security/whispermemos-com/whispermemos-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Whisper Memos Plans Pricing](https://apis.io/plans/whispermemos-com/whispermemos-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://whispermemos.com/)
+- [Documentation](https://docs.whispermemos.com/)
+- [Getting started](https://whispermemos.com/kb/getting-started/welcome)
+- [Pricing](https://whispermemos.com/landing/pricing)
+- [Support](https://whispermemos.com/page/support)
+- [Changelog](https://whispermemos.com/changelog)
+- [Terms of service](https://whispermemos.com/page/terms-of-use)
+- [Privacy policy](https://whispermemos.com/page/privacy-policy)
+- [GitHub](https://github.com/whispermemos)
+
+## API Evangelist rating
+
+**Kin Score 50.3** — developing · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 53.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 50.5 |
+
+**Agent readiness 39.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/whispermemos-com/](https://apis.io/providers/whispermemos-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Whisper Memos: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/whispermemos-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
